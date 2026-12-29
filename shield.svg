@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<defs><radialGradient id="ig" cx=".15" cy="1" r="1.15"><stop stop-color="#ffdd55"/><stop offset=".29" stop-color="#ff8b33"/><stop offset=".53" stop-color="#ff3658"/><stop offset=".76" stop-color="#ce2da5"/><stop offset="1" stop-color="#7245ed"/></radialGradient></defs>
+<path fill="url(#ig)" d="M8 25Q8 3 30 3H98Q120 3 120 25V65Q120 98 64 126Q8 98 8 65Z"/>
+<path stroke="white" stroke-width="8" fill="none" d="M25 38Q25 20 43 20H85Q103 20 103 38V64Q103 84 64 106Q25 84 25 64Z"/>
+<circle cx="64" cy="59" r="20" stroke="white" stroke-width="8" fill="none"/><circle fill="white" cx="88" cy="35" r="5"/>
+</svg>

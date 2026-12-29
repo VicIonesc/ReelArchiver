@@ -1,0 +1,10 @@
+{
+ "manifest_version":3, "name":"ReelArchiver","version":"2.1.0",
+ "description":"Save Instagram videos to a local folder on demand or when you visit Instagram.",
+ "permissions":["scripting","storage"],
+ "host_permissions":["https://www.instagram.com/*","https://*.cdninstagram.com/*","https://*.fbcdn.net/*"],
+ "icons":{"16":"16.png","32":"32.png","48":"48.png","128":"128.png"},
+ "content_scripts":[{"matches":["https://www.instagram.com/*"],"js":["visit.js"]}],
+ "action":{"default_title":"Open ReelArchiver"},
+ "background":{"service_worker":"open.js","type":"module"}
+}

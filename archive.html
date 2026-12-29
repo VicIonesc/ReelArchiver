@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReelArchiver</title><link rel="icon" href="32.png"><link rel="stylesheet" href="style.css">
+<main>
+<header><img src="shield.svg" width="46" alt="">ReelArchiver</header>
+<h1>Back up saved videos</h1>
+<p>Keep Instagram open while your videos download. Photos and existing backups are skipped.</p>
+<article>
+<label for="folder">Backup folder</label>
+<button id="folder"><svg viewBox="0 0 24 24"><path d="M2 7V5q0-2 2-2h5l3 3h8q2 0 2 2v10q0 2-2 2H4q-2 0-2-2zM2 10h20"/></svg><span id="path">Choose a folder</span><strong id="choose">Browse</strong></button>
+<div class="pair">
+<label>Video quality<select id="quality"><option value="best">Best available</option><option value="720">Prefer 720p or lower</option><option value="small">Smallest resolution</option></select></label>
+<label>New videos per run<input id="limit" type="number" min="1" step="1" placeholder="All videos"><small>Leave blank to do all</small></label>
+</div>
+<label class="toggle"><span>Automatic backup<small>Check for new saves when you visit Instagram signed in.</small></span><input type="checkbox" id="auto" role="switch"></label>
+<section><button id="start" disabled><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></svg>Start backup</button><button id="stop" disabled>Stop</button></section>
+<div id="status" role="status">Choose a folder to begin.</div>
+<small id="counts"></small><ol id="log"></ol>
+</article>
+<footer>Use only with permission. Instagram restricts automated collection and may limit your account. Video quality depends on available versions.</footer>
+</main><script type="module" src="archive.js"></script></html>
