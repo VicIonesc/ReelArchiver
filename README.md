@@ -1,16 +1,15 @@
 # ReelArchiver
 
-I built ReelArchiver because reels kept disappearing from my Instagram saves without warning. This Chrome extension downloads saved videos as MP4s, so you still have a copy if the original post gets deleted.
+If a reel gets taken down, it just disappears from your saves. You probably won't even know which one it was.
+
+So I made a Chrome extension that downloads them to a folder on my computer.
 
 ## Setup
 
-1. Clone this repo or download and unzip it.
-2. Open `chrome://extensions`, enable **Developer mode**, and click **Load unpacked**. Select the folder containing `manifest.json`.
-3. Sign in to Instagram and open **ReelArchiver** from Chrome’s Extensions menu.
-4. Choose a backup folder and video quality, then click **Start backup**. Leave the limit blank to download all available videos.
+1. Download and unzip the repo.
+2. Open `chrome://extensions`, turn on **Developer mode** and click **Load unpacked**.
+3. Pick the folder with `manifest.json` in it.
 
-Turn on **Automatic backup** to check for new saves whenever you open Instagram or switch back to its tab. You can close ReelArchiver. Keep Instagram open until the downloads finish.
+Open Instagram, click ReelArchiver and choose where to save the videos. Leave the limit blank to get them all.
 
-ReelArchiver skips photos and any videos already in your backup folder.
-
-Instagram restricts automated collection. Only archive content you have permission to download.
+Turn on **Automatic backup** to check for new videos whenever you open Instagram or switch back to the tab. You can leave ReelArchiver closed.
